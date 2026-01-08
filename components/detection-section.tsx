@@ -98,7 +98,7 @@ export default function DetectionSection() {
       const formData = new FormData()
       formData.append("file", file)
 
-      const response = await fetch("http://127.0.0.1:8000/arthritis-detector", {
+      const response = await fetch("https://tynyshtyk-btynarthritis.hf.space/arthritis-detector", {
         method: "POST",
         body: formData,
       })
